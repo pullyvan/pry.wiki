@@ -3,7 +3,7 @@
 # <a name="download">Download the project</a>
 Git clone https://github.com/pullyvan/pry.git
 
-# <a name="nodejs">Nodejs</a>
+## <a name="nodejs">Nodejs</a>
 
 After you clone the project please install the amazon awk packages for nodejs, 
 To make this you have to install nodejs 
@@ -21,7 +21,7 @@ Create a credentials folder at ~/.aws/ and file ~/.aws/credentials on Mac/Linux 
 aws_access_key_id = 
 aws_secret_access_key = 
 ```
-you can see ** our key on <a href="https://console.aws.amazon.com/iam/home?region=us-west-2#/security_credential">https://console.aws.amazon.com/iam/home?region=us-west-2#/security_credential<\a> **
+you can see **our key on <a href="https://console.aws.amazon.com/iam/home?region=us-west-2#/security_credential">https://console.aws.amazon.com/iam/home?region=us-west-2#/security_credential<\a>**
 please use the root account if don't have the access please contact paco (you have to click on new key and then it will show you the secret key and the access key) 
 
 ## insert this in each db file 
@@ -36,4 +36,4 @@ AWS.config.update({
 var dynamodb = new AWS.DynamoDB();
 ```
 
-#Troubleshoot
+# <a name="troubleshoot">Troubleshoot</a>
