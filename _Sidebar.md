@@ -2,6 +2,6 @@
 
 [Configure](#configure)
 
-[Use](#install)
+[Use](#use)
 
-[Troubleshot](#troubleshot)
+[Troubleshoot](#troubleshoot)
