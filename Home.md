@@ -2,8 +2,7 @@
 
 # <a name="download">Download the project</a>
 Git clone https://github.com/pullyvan/pry.git
-
-## Nodejs
+## Nodejs
 
 After you clone the project please install the amazon awk packages for nodejs, 
 To make this you have to install nodejs 
