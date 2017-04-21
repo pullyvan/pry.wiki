@@ -9,7 +9,7 @@ To make this you have to install nodejs
 ```
 https://nodejs.org/en/
 ```
-go to the download project location and do a 
+go to the download project location and do
 ```
 npm install
 ```
