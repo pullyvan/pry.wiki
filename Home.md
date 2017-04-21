@@ -9,6 +9,7 @@ To make this you have to install nodejs
 ```
 https://nodejs.org/en/
 ```
+go to the download project location and do a npm install
 then you can install aws package
 ```
 npm install aws-sdk
