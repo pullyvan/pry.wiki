@@ -16,10 +16,6 @@ go to the download project location and do
 ```
 npm install
 ```
-then you can install aws package
-```
-npm install aws-sdk
-```
 # <a name="configure">Configure</a> 
 Create a credentials folder at ~/.aws/ and file ~/.aws/credentials on Mac/Linux or C:\Users\USERNAME\.aws\credentials on Windows
 ```
