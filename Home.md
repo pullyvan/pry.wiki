@@ -42,6 +42,11 @@ AWS.config.update({
 });
 
 var dynamodb = new AWS.DynamoDB();
+import AWS = require('aws-sdk');
+// import AWS object without services
+import AWS = require('aws-sdk/global');
+// import individual service
+import S3 = require('aws-sdk/clients/s3');
 ```
 
 # <a name="troubleshoot">Troubleshoot</a>
