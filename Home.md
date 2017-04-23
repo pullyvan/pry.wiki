@@ -39,6 +39,9 @@ AWS.config.update({
 });
 
 var dynamodb = new AWS.DynamoDB();
+```
+For TS file you can import dynamodb
+```
 import AWS = require('aws-sdk');
 // import AWS object without services
 import AWS = require('aws-sdk/global');
