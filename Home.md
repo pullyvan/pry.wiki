@@ -1,7 +1,10 @@
 
 
 # <a name="download">Download the project</a>
+if have a windows https://git-scm.com/download/win Please install git for windows
+```
 Git clone https://github.com/pullyvan/pry.git
+```
 ## Nodejs
 
 After you clone the project please install the amazon awk packages for nodejs, 
