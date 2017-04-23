@@ -14,6 +14,7 @@ https://nodejs.org/en/
 ```
 go to the download project location and do
 ```
+cd pry/pry
 npm install
 ```
 # <a name="configure">Configure</a> 
